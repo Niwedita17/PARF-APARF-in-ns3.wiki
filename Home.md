@@ -19,7 +19,8 @@
 * End-Sem Exam
 
 ### Week 5 (November 27-28, 2020)
-* Added the results
+* Added the output files in the repository.
+* Added the comparison results to the paper.
 
 ## Summary
 
