@@ -1,5 +1,3 @@
-## Installation
-
 Install SUMO 1.8.31 before proceeding with the steps given below.  
 
 1. Install SUMO related packages
