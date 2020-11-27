@@ -8,12 +8,18 @@
 ### Week 2 (November 2-7, 2020)
 * Gone through the ns3 implementation of PARF algorithm.
 * Gone through the ns3 implementation of APARF algorithm.
-* Gone through the ns3 example "vanet-routing-compare.cc".
+* Gone through the ns3 example " vanet-routing-compare.cc ".
 
 ### Week 3 (November 9-14, 2020)
 * Experimented with different Simulation parameters.
 * Started working on results.
 * Started writing a report.
+
+### Week 4 (November 15-26, 2020)
+* End-Sem Exam
+
+### Week 5 (November 27-28, 2020)
+* Added the results
 
 ## Summary
 
