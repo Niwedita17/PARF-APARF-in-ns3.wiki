@@ -57,5 +57,5 @@ $ /usr/share/sumo/tools/traceExporter.py --fcd-input maptrace.xml --ns2mobility-
 
 16. Run vanet-routing-compare.cc
 ```
-$ ./waf --run "vanet-routing-compare --loadconfig=scenario2.txt"
+$  ./waf --run "scratch/vanet-routing-compare --scenario=2"
 ```
