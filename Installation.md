@@ -50,7 +50,7 @@ $ sumo -c map.sumo.cfg —-fcd-output maptrace.xml
 
 14. Generate “ns movements” file
 ```
-$ /usr/share/sumo/tools/traceExporter.py --fcd-input maptrace.xml --ns2mobility-output mobility.ns
+$ /usr/share/sumo/tools/traceExporter.py --fcd-input maptrace.xml --ns2mobility-output mobility-nitk.tcl
 ```
 
 15. Make necessary changes in scenario 2 of ns-3.28/src/wave/examples/vanet-routing-compare.cc
